@@ -1,0 +1,179 @@
+{
+    "restaurant": "Saffron Courtyard",
+    "opening_hours": {
+        "Saturday-Thursday": "12 PM - 11 PM",
+        "Friday": "2 PM - 11 PM"
+    },
+    "menu": {
+        "S1": {
+            "name": "Chicken Corn Soup",
+            "price": 450,
+            "allergens": [
+                "Egg"
+            ]
+        },
+        "S2": {
+            "name": "Vegetable Spring Rolls (6)",
+            "price": 550,
+            "allergens": [
+                "Gluten",
+                "Soy"
+            ]
+        },
+        "S3": {
+            "name": "Dahi Baray",
+            "price": 400,
+            "allergens": [
+                "Dairy"
+            ]
+        },
+        "S4": {
+            "name": "Fish Fingers (8)",
+            "price": 950,
+            "allergens": [
+                "Fish",
+                "Gluten",
+                "Egg"
+            ]
+        },
+        "M1": {
+            "name": "Chicken Karahi (Half)",
+            "price": 1400,
+            "allergens": [
+                "Dairy"
+            ]
+        },
+        "M2": {
+            "name": "Mutton Karahi (Half)",
+            "price": 2600,
+            "allergens": [
+                "Dairy"
+            ]
+        },
+        "M3": {
+            "name": "Chicken Biryani (Single)",
+            "price": 550,
+            "allergens": [
+                "Dairy"
+            ]
+        },
+        "M4": {
+            "name": "Daal Makhani",
+            "price": 700,
+            "allergens": [
+                "Dairy"
+            ]
+        },
+        "M5": {
+            "name": "Grilled Chicken with Vegetables",
+            "price": 1250,
+            "allergens": [
+                "Dairy"
+            ]
+        },
+        "M6": {
+            "name": "Beef Burger with Fries",
+            "price": 900,
+            "allergens": [
+                "Gluten",
+                "Dairy",
+                "Egg"
+            ]
+        },
+        "M7": {
+            "name": "Vegetable Alfredo Pasta",
+            "price": 1100,
+            "allergens": [
+                "Gluten",
+                "Dairy"
+            ]
+        },
+        "B1": {
+            "name": "Chicken Tikka (Quarter)",
+            "price": 500,
+            "allergens": [
+                "Dairy"
+            ]
+        },
+        "B2": {
+            "name": "Seekh Kebab Beef (4)",
+            "price": 900,
+            "allergens": []
+        },
+        "B3": {
+            "name": "Malai Boti (8 Pieces)",
+            "price": 950,
+            "allergens": [
+                "Dairy"
+            ]
+        },
+        "R1": {
+            "name": "Tandoori Roti",
+            "price": 40,
+            "allergens": [
+                "Gluten"
+            ]
+        },
+        "R2": {
+            "name": "Garlic Naan",
+            "price": 180,
+            "allergens": [
+                "Gluten",
+                "Dairy"
+            ]
+        },
+        "D1": {
+            "name": "Gulab Jamun (4)",
+            "price": 350,
+            "allergens": [
+                "Dairy",
+                "Gluten"
+            ]
+        },
+        "D2": {
+            "name": "Kheer",
+            "price": 300,
+            "allergens": [
+                "Dairy",
+                "Nuts"
+            ]
+        },
+        "D3": {
+            "name": "Chocolate Brownie",
+            "price": 500,
+            "allergens": [
+                "Gluten",
+                "Dairy",
+                "Egg"
+            ]
+        },
+        "K1": {
+            "name": "Mint Margarita",
+            "price": 350,
+            "allergens": []
+        },
+        "K2": {
+            "name": "Sweet/Salted Lassi",
+            "price": 300,
+            "allergens": [
+                "Dairy"
+            ]
+        },
+        "K3": {
+            "name": "Soft Drink 345ml",
+            "price": 150,
+            "allergens": []
+        },
+        "K4": {
+            "name": "Mineral Water 500ml",
+            "price": 80,
+            "allergens": []
+        }
+    },
+    "delivery": {
+        "Clifton": 100,
+        "DHA": 150,
+        "Saddar": 200,
+        "PECHS": 250
+    }
+}
